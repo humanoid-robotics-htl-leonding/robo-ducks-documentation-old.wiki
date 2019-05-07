@@ -24,7 +24,7 @@ Goal
 Ball
 * diameter: 0.1
 
-# Old
+# Official
 ```json
 {
     "field": {
@@ -44,6 +44,33 @@ Ball
         "postDiameter": 0.1,
         "height": 0.8,
         "innerWidth": 1.5,
+        "depth": 0.5
+    },
+    "ball": {
+        "diameter": 0.1
+    }
+}
+```
+# Ours
+```json 
+{
+    "field": {
+        "length": 5.24,
+        "width": 3.38,
+        "lineWidth": 0.06,
+        "penaltyMarkerSize": 0.06,
+        "penaltyMarkerDistance": 0.73,
+        "penaltyAreaLength": 0.39,
+        "penaltyAreaWidth": 1.0,
+        "centerCircleDiameter": 0.81,
+        "borderStripWidth": 0.28,
+        "throwInLineLength": 4.0,
+        "throwInLineSpacing": 0.26
+    },
+    "goal": {
+        "postDiameter": 0.1,
+        "height": 0.8,
+        "innerWidth": 1.45,
         "depth": 0.5
     },
     "ball": {
