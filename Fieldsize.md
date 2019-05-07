@@ -1,3 +1,3 @@
 We measured our Green field:
-* 338cm
-* 524cm
+* length: 524cm
+* width: 338cm
