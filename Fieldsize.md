@@ -24,7 +24,9 @@ Goal
 Ball
 * diameter: 0.1
 
-# Official
+# JSON-Configuration
+Configuration under: `/home/configuration/location/default/map.json`
+## Official
 ```json
 {
     "field": {
@@ -51,7 +53,7 @@ Ball
     }
 }
 ```
-# Ours
+## Ours
 ```json 
 {
     "field": {
