@@ -1,4 +1,5 @@
 We measured our Green field:
+
 Fiels
 * length: 5.24
 * width: 3.38
@@ -13,10 +14,12 @@ BORDER STRIP WIDTHS ARE NOT EQUAL ON EVERY SIDE
 * throwInLineLength: 4.0, was 7.0
 * throwInLineSpacing: 0.26, was 0.4
 THOSE TWO ARE NOT MEASUREMENTS
+
 Goal
 * postDiameter: 0.1
 * height: 0.8
 * innerWidth: 1.45,
 * depth: 0.5
+
 Ball
 * diameter: 0.1
