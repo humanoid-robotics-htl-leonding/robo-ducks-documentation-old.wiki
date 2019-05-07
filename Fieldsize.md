@@ -1,6 +1,6 @@
 We measured our Green field:
 
-Fiels
+Field
 * length: 5.24
 * width: 3.38
 * lineWidth: 0.061
