@@ -1,5 +1,7 @@
 We measured our Green field:
 
+![Field image](https://github.com/humanoid-robotics-htl-leonding/robo-ducks-documentation/blob/develop/images/fieldSize_1.png)
+
 Field
 * length: 5.24
 * width: 3.38
