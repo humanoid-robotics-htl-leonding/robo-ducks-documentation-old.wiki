@@ -54,3 +54,6 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 * Setup via Web-Interface
 * Didn't help
 * Gammaray
+* Didn't help
+* **Upload with -c (Upload whole configs)**
+* Did help!
