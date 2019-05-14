@@ -42,3 +42,4 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 ```
 
 * Gammaray
+* Didn't help
