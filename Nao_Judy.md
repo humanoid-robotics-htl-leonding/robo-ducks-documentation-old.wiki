@@ -40,3 +40,5 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 [TUHH_ERROR	] Exception in NaoInterface or TUHH:
 [TUHH_ERROR	] No Default input device found.
 ```
+
+* Gammaray
