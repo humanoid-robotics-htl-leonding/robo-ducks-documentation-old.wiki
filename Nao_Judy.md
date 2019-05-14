@@ -1,5 +1,10 @@
 # Judy
 
+
+## General Info (Stand 14.05.2019)
+Name: "roboducks16"
+IP: 10.0.0.5
+
 ## 14.05.2019
 We tried to run tuhhnao on Judy. Then this error occurred.
 ```
