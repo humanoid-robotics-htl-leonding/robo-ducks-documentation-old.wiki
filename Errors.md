@@ -38,3 +38,4 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 [TUHH_ERROR	] Exception in NaoInterface or TUHH:
 [TUHH_ERROR	] No Default input device found.
 ```
+When starting Luc, everything looks fine, but he does not respond to pressing the chest button. After some time the chest light becomes red and he does nothing.
