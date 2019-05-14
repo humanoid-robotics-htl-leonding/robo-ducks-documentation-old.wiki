@@ -50,5 +50,7 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 * Didn't help
 * Flash
 * Gammaray
-* Didn't Help
+* Didn't help
 * Setup via Web-Interface
+* Didn't help
+* Gammaray
