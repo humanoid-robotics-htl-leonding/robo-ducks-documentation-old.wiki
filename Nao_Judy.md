@@ -66,4 +66,4 @@ We could not retrieve Judy's camera feed.
 * Flash
 * Gammaray
 * Compiled and uploaded (with -c)
-* Didn't h
+* Didn't help
