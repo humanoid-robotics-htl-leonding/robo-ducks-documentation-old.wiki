@@ -57,3 +57,13 @@ ALSA lib pcm_dmix.c:1099:(snd_pcm_dmix_open) unable to open slave
 * Didn't help
 * **Upload with -c (Upload whole configs)**
 * Did help!
+
+## 21.05.2019
+We could not retrieve Judy's camera feed.
+* Compiled and uploaded (with -c)
+* Gammaray
+* Didn't help
+* Flash
+* Gammaray
+* Compiled and uploaded (with -c)
+* Didn't h
