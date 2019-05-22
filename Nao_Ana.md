@@ -1,7 +1,7 @@
 # Anastasia
 
 ## General Info (Stand 14.05.2019)
-Name: "Ana"
+Name: "Anastasia"
 
 ## 22.05.2019
 * Issued ```echo "Anastasia" > /etc/hostname```
