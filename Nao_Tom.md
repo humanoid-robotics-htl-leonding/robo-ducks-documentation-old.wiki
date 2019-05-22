@@ -1,4 +1,9 @@
 # Tom
 
 ## General Info (Stand 14.05.2019)
-Name: "YOUR_TEAM_NAME_HERE15"
+Name: "Tom"
+
+## 22.05.2019
+Issued ```echo "Tom" > /etc/hostname```
+Updated Language Packs
+
