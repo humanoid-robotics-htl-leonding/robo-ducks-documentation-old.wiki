@@ -6,4 +6,4 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 * [Tom](Nao_Tom)
 
 # Game Setup
-* [Game Setup](Game_Setup)
+* [Game Setup](Game-Setup)
