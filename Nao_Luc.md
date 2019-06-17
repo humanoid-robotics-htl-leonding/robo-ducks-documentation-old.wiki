@@ -1,6 +1,6 @@
 # Luc
 
-## General Information
+## General Info
 * Name: Luc
 * Player no.: 3
 
