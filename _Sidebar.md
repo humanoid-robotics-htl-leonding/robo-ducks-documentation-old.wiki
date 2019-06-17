@@ -7,3 +7,4 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 
 # Game Setup
 * [Game Setup](Game-Setup)
+* [MATE](Mate)
