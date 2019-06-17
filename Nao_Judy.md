@@ -6,7 +6,8 @@
 
 ## 17.06.2019
 
-Issued `echo "Judy" >> /etc/hostname`
+* Issued `echo "Judy" >> /etc/hostname`
+* Gammaray
 
 ## 21.05.2019
 We could not retrieve Judy's camera feed.
