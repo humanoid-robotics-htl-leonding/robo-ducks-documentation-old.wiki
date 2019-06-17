@@ -1,9 +1,8 @@
 # Anastasia
 
 ## General Info (Stand 22.05.2019)
-Name: "Anastasia"
-
-Player no.: 1
+* Name: "Anastasia"
+* Player no.: 1
 
 ## 22.05.2019
 * Issued ```echo "Anastasia" > /etc/hostname```
