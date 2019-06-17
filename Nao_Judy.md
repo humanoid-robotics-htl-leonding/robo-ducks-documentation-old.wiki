@@ -3,8 +3,7 @@
 
 ## General Info (Stand 14.05.2019)
 * Name: "Judy"
-
-Player no.: 4
+* Player no.: 4
 
 ## 17.06.2019
 
