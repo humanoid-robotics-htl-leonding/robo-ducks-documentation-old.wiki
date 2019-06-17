@@ -2,8 +2,11 @@
 
 
 ## General Info (Stand 14.05.2019)
-* Name: "roboducks16"
-* IP: 10.0.0.5
+* Name: "Judy"
+
+## 17.06.2019
+
+Issued `echo "Judy" >> /etc/hostname`
 
 ## 21.05.2019
 We could not retrieve Judy's camera feed.
