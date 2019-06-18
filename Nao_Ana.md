@@ -1,7 +1,7 @@
 # Anastasia
 
 ## General Info (Stand 22.05.2019)
-* Name: "Anastasia"
+* Name: Anastasia
 * Player no.: 1
 
 ## 22.05.2019
