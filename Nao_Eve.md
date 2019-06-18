@@ -5,4 +5,5 @@
 * Player no.: 5
 
 ## 18.06.2019
- * Changed password of "nao" to "nao"
+* Changed password of "nao" to "nao"
+* Gammaray
