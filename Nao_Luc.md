@@ -8,6 +8,7 @@
  * Flashed
  * Gammarayed with #3
  * Copied Sysroot with #3
+ * Sysroot Luc
 
 ## 22.05.2019
 * Started Web-Interface-Setup
