@@ -3,6 +3,7 @@
 ## General Info
 * Name: Luc
 * Player no.: 3
+* Possibly a V3 Nao?
 
 ## 18.06.2019
  * Flashed
