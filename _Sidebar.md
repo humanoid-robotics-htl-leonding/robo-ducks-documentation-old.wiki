@@ -1,10 +1,10 @@
 # Naos
 Append new Journal entries on top of each page please. Examples include (Renaming, Gammaray, Flash, Errors)
-* [Ana](Nao_Ana)
-* [Judy](Nao_Judy)
-* [Luc](Nao_Luc)
-* [Tom](Nao_Tom)
-* [Eve](Nao_Eve)
+* [1 Ana](Nao_Ana)
+* [2 Tom](Nao_Tom)
+* [3 Luc](Nao_Luc)
+* [4 Judy](Nao_Judy)
+* [5 Eve](Nao_Eve)
 
 # Game Setup
 * [Game Setup](Game-Setup)
