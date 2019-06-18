@@ -7,6 +7,7 @@
 ## 18.06.2019
  * Flashed
  * Gammarayed with #3
+ * Copied Sysroot with #3
 
 ## 22.05.2019
 * Started Web-Interface-Setup
