@@ -5,6 +5,10 @@
 * Name: "Judy"
 * Player no.: 4
 
+## 25.06.2019
+
+Judy is not able to stand up because of the left hip motor.
+
 ## 17.06.2019
 
 * Issued `echo "Judy" >> /etc/hostname`
