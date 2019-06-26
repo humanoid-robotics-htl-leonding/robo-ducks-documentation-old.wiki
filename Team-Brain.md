@@ -8,6 +8,7 @@ To get help with problems with the Brain component, [click here](https://www.you
 * Funktioniert passen?
 * Wie kriegt das Bishop/support-striker die Position?
 * Kann man GameState D im MATE ansehen?
+* Geht SPLNetwork nur fürs SPL im GameController oder auch fürs PlayOff (wos is des überhaupt?)
 
 # Long Term Tasks ✘ ✔
 * Corner & Kick in Roles
