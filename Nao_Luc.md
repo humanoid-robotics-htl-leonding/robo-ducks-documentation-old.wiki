@@ -5,6 +5,11 @@
 * Player no.: 3
 * Possibly a V3 Nao?
 
+## 26.06.2019
+
+No german installed !!
+There might be a problem with the wlan card.
+
 ## 18.06.2019
  * Flashed
  * Gammarayed with #3
