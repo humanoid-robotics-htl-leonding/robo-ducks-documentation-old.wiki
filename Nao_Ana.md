@@ -3,12 +3,15 @@
 ## General Info (Stand 22.05.2019)
 * Name: Anastasia
 * Player no.: 1
+* Body ID: ALDR1312N090180
 
 ## 25.06.2019
 
 ### Hardware Error
-There is probably a problem with the left arm and the fan in the head of Ana.
-And when she is walking she is leaning back.
+* fan is broken
+* left hand isn't working well
+* left hip is completely wrong aligned
+* right hip is minimal wrong aligned
 
 ## 22.05.2019
 * Issued ```echo "Anastasia" > /etc/hostname```
