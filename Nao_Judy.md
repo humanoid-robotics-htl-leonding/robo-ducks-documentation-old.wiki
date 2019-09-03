@@ -5,6 +5,9 @@
 * Name: "Judy"
 * Player no.: 4
 
+## 3.9.2019
+* swapped battery with battery of **this** box
+
 ## 25.06.2019
 
 Judy is not able to stand up because of the left hip motor.
