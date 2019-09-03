@@ -7,6 +7,7 @@
 
 ## 3.9.2019
 * swapped battery with battery of **this** box
+![Batterybox1](https://github.com/humanoid-robotics-htl-leonding/robo-ducks-documentation/blob/master/wiki_images/IMG_20190903_172328.jpg)
 
 ## 25.06.2019
 
