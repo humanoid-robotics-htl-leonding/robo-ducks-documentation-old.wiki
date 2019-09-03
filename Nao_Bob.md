@@ -1,3 +1,3 @@
-# Bob Log 
+# Bob 
 ## 3.9.2019
-Passwort gesetzt auf nao von Faba8888
+* Password of "nao" changed to "nao" from "Faba8888"
