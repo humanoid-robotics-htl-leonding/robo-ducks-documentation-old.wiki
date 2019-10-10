@@ -6,7 +6,7 @@
 * Foot contact problem (read below)
 
 ## 10.10.2019
-* The tight foot contact sensor alternates between true and false every second,
+* The right foot contact sensor alternates between true and false every second,
   no matter if she is standing or lifted up.
 
 ## 18.06.2019
