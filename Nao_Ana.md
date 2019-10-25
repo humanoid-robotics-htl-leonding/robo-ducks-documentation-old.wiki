@@ -4,6 +4,7 @@
 * Name: Anastasia
 * Player no.: 1
 * Body ID: ALDR1312N090180
+* Schraubengewinde des Batteriefachs fallen raus --> Akku fällt manchmal raus --> Sudden shut down
 
 ## 25.06.2019
 
