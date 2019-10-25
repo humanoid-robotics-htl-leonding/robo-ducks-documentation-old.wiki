@@ -9,7 +9,7 @@ The base ActionCommand uses a `Audio(0)`.
 Audio(float frequency)
 ```
 Constructs an Audio with the given Frequency. You are advised to use the static factory Functions
-```
+```cpp
 ActionCommand::Audio::audioC4()
 ActionCommand::Audio::audioC5()
 ActionCommand::Audio::audioC6()
