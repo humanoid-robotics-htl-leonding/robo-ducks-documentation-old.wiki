@@ -1,1 +1,0 @@
-The AudioPlayer is able to play simple Notes.
