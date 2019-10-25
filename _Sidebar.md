@@ -11,5 +11,8 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 * [Game Setup](Game-Setup)
 * [MATE](Mate)
 
+# Code Docs
+* [Brain](Code-Brain)
+
 # Team
 * [Brain](Team-Brain)
