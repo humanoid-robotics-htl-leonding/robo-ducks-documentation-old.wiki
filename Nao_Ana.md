@@ -6,6 +6,10 @@
 * Body ID: ALDR1312N090180
 * Schraubengewinde des Batteriefachs fallen raus --> Akku fällt manchmal raus --> Sudden shut down
 
+## 25.10.2019
+### Sudden Shutdown
+ * Battery is falling out because of broken threadings.
+
 ## 25.06.2019
 
 ### Hardware Error
