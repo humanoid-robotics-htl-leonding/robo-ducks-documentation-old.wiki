@@ -1,0 +1,31 @@
+= Getting Started
+
+== Setup Machine
+
+Clone Repo::
+Clone `https://github.com/humanoid-robotics-htl-leonding/robo-ducks-core.git`.
+
+NOTE: This directory will be referenced as `projectroot` from now on.
+
+Install Toolchain::
+Ask someone to provide you with the toolchain files.
+In the end, your `[projectroot]/toolchain` directory should look like this:
+
+  [projectroot]
+    L /toolchain
+        L hulks
+            L root
+            L toolchain.cmake
+        L naoqi
+            L ...
+            L toolchain.cmake
+            L toolchain.xml
+            L ...
+        L sysroot.tar.bz
+
+Build Simrobot::
+Go to `[projectroot]/tools/SimRobot` and start `./build_simrobot`. 
+
+NOTE: During this process you may experience some missing system packages, that will have to be installed via `apt-get install`. You are encouraged
+to enhance this doc with writing here which packages 
+are needed: []
