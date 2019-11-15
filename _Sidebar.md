@@ -7,6 +7,8 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 * [5 Eve](Nao_Eve)
 * [6 Bob](Nao_Bob)
 * [7 Grace](Nao_Grace)
+* [8 Linus](Nao_Linus)
+* [9 Margaret](Nao_Margaret)
 
 # Game Setup
 * [Game Setup](Game-Setup)
