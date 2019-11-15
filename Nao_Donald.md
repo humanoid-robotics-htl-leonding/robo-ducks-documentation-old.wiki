@@ -5,4 +5,4 @@
 * Name: "Donald"
 
 ### 25.10.2019
-Geflasht, da man sich mit ssh verbinden konnte aber über Choreographe.
+Geflasht, da man sich mit ssh verbinden konnte aber nicht über Choreographe.
