@@ -3,4 +3,4 @@
 The Whistledetection works by reading Samples into a Buffer and then Fourier-Transforming that.
 
 == Whistle Frequencies
-Are defined in `head/[default]/Chirp.json`
+Are defined in `head/[default]/WhistleDetection.json`
