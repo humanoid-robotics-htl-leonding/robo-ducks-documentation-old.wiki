@@ -12,7 +12,6 @@ To get help with problems with the Brain component, [click here](https://www.you
 
 # Long Term Tasks ✘ ✔
 * Corner & Kick in Roles
-* Neuer GameController
 
 # Members
 * **Erik Mayrhofer**
