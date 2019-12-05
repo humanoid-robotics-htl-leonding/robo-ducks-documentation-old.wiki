@@ -20,3 +20,5 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 
 # Team
 * [Brain](Team-Brain)
+* [Motion](Team-Motion)
+* [Vision](Team-Vision)
