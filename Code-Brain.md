@@ -5,7 +5,7 @@ Look here if you need any help with Brain-Related Code and please post your docu
 To get an insight of how the behaviour works. Please see [Behaviour](Brain-Behaviour)
 
 # Modules
-[Audio Player and General Information for ActionCommands](AudioPlayer-and-AudioRequest
+[Audio Player and General Information for ActionCommands](AudioPlayer-and-AudioRequest)
 
 # Roles
 
