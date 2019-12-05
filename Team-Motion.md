@@ -8,3 +8,5 @@
 * Balance overhaul
 * Motor usage reduction
 * More accurate kicks (direction and distance)
+
+# Members
