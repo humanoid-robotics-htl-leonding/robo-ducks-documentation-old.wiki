@@ -1,6 +1,6 @@
-# Motion Team Notes #
+= Motion Team Notes 
 
-## Todo ##
+== Todo 
 
 * Safe kicks (falling when hot)
 * Path optimization
@@ -9,4 +9,10 @@
 * Motor usage reduction
 * More accurate kicks (direction and distance)
 
-# Members
+== Members
+
+* **Maximilian Wahl**
+* Florentin Gewessler
+* Lukas Gaisbauer
+* Emina Slijivic
+* ...
