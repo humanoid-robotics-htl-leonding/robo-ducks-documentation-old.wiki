@@ -5,7 +5,7 @@
 * Name: "Margaret"
 
 ## 12.12.2019
-* Runtime errors are gone🦀
+* 🦀Runtime errors are gone🦀
 
 ## 10.12.2019
 * Compiled tuhhnao
