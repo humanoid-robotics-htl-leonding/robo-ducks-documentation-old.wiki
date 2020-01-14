@@ -20,6 +20,8 @@ scripts/midas upload -e develop nao6 <1>
 . If you just want to start the program use `midas start`
 
 === Compile and Upload
+Before you can compile you need to `midas setup [target]`. This has to be only done once until you setup for another target.
+
 There are several "targets", each describing a possible device which we can build the code for.
 
 .Targets
