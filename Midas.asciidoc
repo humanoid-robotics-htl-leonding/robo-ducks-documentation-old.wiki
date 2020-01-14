@@ -1,7 +1,7 @@
 = Midas
 Midas is a new Script-Wrangler written in Python to simplify the process of uploading and compiling for naos.
 
-== Usage of `M̀idas`
+== Usage of `Midas`
 The central tool when developing RoboDucks-Code is the midas-script.
 
 ``` bash
