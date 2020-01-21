@@ -2,7 +2,9 @@
 
 # Tasks
 Center Circle Detection
+
 Line Intersection Detection
+
 Camera Calibration
 
 # Member
