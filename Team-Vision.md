@@ -6,6 +6,6 @@
 * Camera Calibration
 
 # Member
-* Florian Schwarcz
+* **Florian Schwarcz**
 * Christoph Knoll
 * Marc Kruiß
