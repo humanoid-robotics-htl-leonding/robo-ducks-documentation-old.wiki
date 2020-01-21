@@ -1,1 +1,11 @@
-To view the actual code repo see robo-ducks-core
+# Vision
+
+# Tasks
+Center Circle Detection
+Line Intersection Detection
+Camera Calibration
+
+# Member
+Florian Schwarcz
+Christoph Knoll
+Marc Kruiß
