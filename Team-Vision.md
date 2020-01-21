@@ -1,13 +1,11 @@
 # Vision
 
 # Tasks
-Center Circle Detection
-
-Line Intersection Detection
-
-Camera Calibration
+* Center Circle Detection
+* Line Intersection Detection
+* Camera Calibration
 
 # Member
-Florian Schwarcz
-Christoph Knoll
-Marc Kruiß
+* Florian Schwarcz
+* Christoph Knoll
+* Marc Kruiß
