@@ -6,7 +6,7 @@
 
 ## would be good to be implemented
 
-* new goal detection through the whistle
+* new goal is shot detection through the whistle
 
 * kick off whistle position is more specified
 
