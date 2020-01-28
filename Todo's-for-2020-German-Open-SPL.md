@@ -1,0 +1,17 @@
+## is needed to implement
+
+* indirect kick(a free kick may not be allowed to shoot directly into the goal)
+
+* kick in for ball leafing the field(its not relevant whether it is a kick in or a corner)
+
+## would be good to be implemented
+
+* new goal detection through the whistle
+
+* kick off whistle position is more specified
+
+* no kick off shot penalty(substituted with the indirect kick rule)
+
+* changed phrase for ending freekick to "Ball free"
+
+* penalty kick time reduced to 30 sec and other placement
