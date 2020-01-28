@@ -2,7 +2,9 @@
 
 * indirect kick(a free kick may not be allowed to shoot directly into the goal)
 
-* kick in for ball leafing the field(its not relevant whether it is a kick in or a corner)
+* kick in for ball leaving the field(its not relevant whether it's a kick in or a corner)
+
+
 
 ## would be good to be implemented
 
@@ -12,6 +14,6 @@
 
 * no kick off shot penalty(substituted with the indirect kick rule)
 
-* changed phrase for ending freekick to "Ball free"
+* changed phrase for ending Free kick to "Ball free"
 
-* penalty kick time reduced to 30 sec and other placement
+* penalty kick time reduced to 30 sec and other placement of the nao
