@@ -1,6 +1,6 @@
 # Naos
 
-[Who To Ask](Who_To_Ask)
+[Who To Ask](Who-To-Ask)
 
 Append new Journal entries on top of each page please. Examples include (Renaming, Gammaray, Flash, Errors)
 * [1 Ana](Nao_Ana)
