@@ -1,4 +1,5 @@
 # Naos
+
 [Who To Ask](Who_To_Ask)
 
 Append new Journal entries on top of each page please. Examples include (Renaming, Gammaray, Flash, Errors)
