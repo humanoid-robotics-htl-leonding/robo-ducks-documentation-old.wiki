@@ -16,7 +16,7 @@ To get help with problems with the Brain component, [click here](https://www.you
 # Members
 * **Erik Mayrhofer**
 * Jan Neuburger
-* Georg Senngsbratl
-* Jakob Wögerbauer
 * Quirin Ecker
+* Vanessa Primetzhofer
+* Phillip Edlinger
 * Simon Holzapfel
