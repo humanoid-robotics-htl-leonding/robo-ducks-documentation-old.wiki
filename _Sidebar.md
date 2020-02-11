@@ -27,4 +27,4 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 * [Vision](Team-Vision)
 
 # ToDo's
-* [German Open 2020](Todo's for 2020 German Open SPL)
+* [German Open 2020](Todo's-for-2020-German-Open-SPL)
