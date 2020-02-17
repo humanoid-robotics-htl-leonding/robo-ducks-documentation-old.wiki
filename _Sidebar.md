@@ -20,7 +20,7 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 
 # Code Docs
 * [Brain](Code-Brain)
-* [Motion](Regarding Kicks)
+* [Kicks](Regarding Kicks)
 
 # Team
 * [Brain](Team-Brain)
