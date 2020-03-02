@@ -12,6 +12,10 @@ connmanctl services | grep "NAOroboducks"
 # (Possible output:
 # NAOroboducks5        wifi_2824ff4d2fe3_4e414f726f626f6475636b7335_managed_psk)
 
+connmanctl agent on
+
 connmanctl connect [wifi identifier]
 
 ----
+
+https://wiki.archlinux.org/index.php/ConnMan#Connecting_to_a_protected_access_point[Further Information]
