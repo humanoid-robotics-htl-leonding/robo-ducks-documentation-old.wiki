@@ -7,10 +7,10 @@ connmanctl enable wifi
 connmanctl scan wifi
 
 connmanctl services | grep "NAOroboducks"
-(You can leave out the pipe to get a full list of available wifis)
+# (You can leave out the pipe to get a full list of available wifis)
 
-(Possible output:
-NAOroboducks5        wifi_2824ff4d2fe3_4e414f726f626f6475636b7335_managed_psk)
+# (Possible output:
+# NAOroboducks5        wifi_2824ff4d2fe3_4e414f726f626f6475636b7335_managed_psk)
 
 connmanctl connect [wifi identifier]
 
