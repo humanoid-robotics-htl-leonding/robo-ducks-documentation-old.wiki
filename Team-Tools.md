@@ -4,7 +4,7 @@ The objective of the tools team is to provide the whole team with software that 
 
 ## Long Term Tasks ##
 
-* Helferlein - The new monitoring tool
+* [Helferlein - The new monitoring tool](Helferlein)
 
 ## Members ##
 
