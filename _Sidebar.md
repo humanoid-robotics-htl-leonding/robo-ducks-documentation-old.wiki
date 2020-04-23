@@ -21,6 +21,7 @@ Append new Journal entries on top of each page please. Examples include (Renamin
 # Code Docs
 * [Brain](Code-Brain)
 * [Regarding Kicks](Regarding-Kicks)
+* [Helferlein](Helferlein)
 
 # Team
 * [Brain](Team-Brain)
