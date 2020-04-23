@@ -1,1 +1,1 @@
-To view the actual code repo see robo-ducks-core
+To view the actual code repo see [robo-ducks-core](https://github.com/humanoid-robotics-htl-leonding/robo-ducks-core)
