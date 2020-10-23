@@ -1,11 +1,12 @@
-# Vision
+= Vision
 
-# Tasks
+= Tasks
 * Center Circle Detection
 * Line Intersection Detection
 * Camera Calibration
 
-# Member
+= Member
 * **Florian Schwarcz**
 * Christoph Knoll
+* Mathias Bal
 * Marc Kruiß
