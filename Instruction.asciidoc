@@ -32,9 +32,9 @@ NOTE: During this process you may experience some missing system packages, that 
 to enhance this doc with writing here which packages 
 are needed: []
 
-Run these commands:
-pip install spur
-pip install paramiko
+=== Run these commands:
+* pip install spur
+* pip install paramiko
 
 === Deployment of the Naos
 ==== Setup 
